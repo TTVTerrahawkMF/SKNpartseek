@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SKNpartseek | Accurate Parts by Chassis Number</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">SKNpartseek</div>
+        <nav>
+            <a href="#">About</a>
+            <a href="tracking.html">Track Order</a>
+            <a href="#" class="cart-icon">🛒 <span id="cart-count">0</span></a>
+        </nav>
+    </header>
+
+    <main class="hero-section">
+        <h1>Find Your Exact Part. Fast.</h1>
+        <p>Enter your 17-digit Chassis (VIN) number below to unlock your vehicle's custom parts catalog.</p>
+
+        <div class="vin-search-container">
+            <input type="text" id="vin-input" placeholder="Enter Your Chassis/VIN Number (e.g., 1HGCM...)" maxlength="17">
+            <button id="vin-submit">FIND PARTS</button>
+            <div id="vin-validation-message" class="validation-message"></div>
+        </div>
+
+        <p class="secondary-search">
+            <a href="#">How to Find Your VIN</a> | <a href="#">Search by Part Name/Code (Requires VIN for Checkout)</a>
+        </p>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 SKNpartseek. All rights reserved.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
